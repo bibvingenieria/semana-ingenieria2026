@@ -144,7 +144,7 @@ const sections = {
       title: "6:00 PM - Gemini Notebook Aplicado a la Investigación",
       description: "El Mg. Ing. Luis Piedra Rubio expuso sobre la aplicación de Gemini Notebook en la investigación, destacando sus herramientas y funcionalidades para organizar información, analizar fuentes y facilitar el desarrollo de trabajos académicos. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/CONFEMARTES01.jpg"]
+      carouselImages: ["/Gemini.jpeg"]
     }
   ],
   'Miércoles 11': [
