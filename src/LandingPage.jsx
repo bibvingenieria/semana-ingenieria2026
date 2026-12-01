@@ -173,15 +173,16 @@ const sections = {
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
       carouselImages: ["/CONFEVIERNES04.jpg"]
 
-    },
-    {
+    }
+  /*  {
       id: 10,
       title: "2:00 PM - Etapa clasificatoria 2. Campeonato futsal Relámpago",
       description: "La etapa clasificatoria 2 del Campeonato de Futsal Relámpago continuó con los encuentros deportivos entre los equipos participantes, promoviendo la competencia y confraternidad universitaria. Lugar: Losa deportiva de la Facultad de Ciencias Biológicas. Organiza: Comité de Deportes de la Facultad de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
       carouselImages: ["/FUTSAL.jpg"]
-    }
+    }*/
   ],
+  
   'Sabado 14': [
     {
       id: 11,
