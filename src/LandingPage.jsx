@@ -92,7 +92,7 @@ className="w-full h-full object-cover"        />
   );
 };
 
-const weekDays = ['Inicio', 'Lunes 09', 'Martes 10', 'Miércoles 11', 'Jueves 12', 'Viernes 13','Sabado 14','Martes 17','Miercoles 18','Jueves 19'];
+const weekDays = ['Inicio', 'Lunes 09', 'Martes 10', 'Miércoles 11', 'Jueves 12', 'Viernes 13',/*'Sabado 14',*/'Martes 17','Miercoles 18','Jueves 19'];
 
 const sections = {
   Inicio: [],
