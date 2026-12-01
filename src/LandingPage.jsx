@@ -171,7 +171,7 @@ const sections = {
       title: "11:00 AM -  Ingeniería Descarbonizada y Algoritmos Verdes: Innovación Material e IA Sostenible para la Infraestructura del Futuro",
       description: "La comunidad de Ingeniería se reunió en la Gran Cena de Confraternidad, una noche especial de celebración y camaradería. El evento contó con un buffet internacional, orquesta en vivo y show artístico. Los docentes, estudiantes y autoridades compartieron en el restaurante Mandarin (Av. Javier Prado Este 1860), cerrando con broche de oro la Semana de la Facultad de Ingeniería 2025.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/CONFEVIERNES04.jpg"]
+      carouselImages: ["/AlgoritmoVerde.jpeg"]
 
     }
   /*  {
