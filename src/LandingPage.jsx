@@ -127,7 +127,7 @@ const sections = {
       title: "6:00 PM - Optimización de Módulo en Joomla y Estrategias Web Asistidas por IA",
       description: "La Mg. Ing. Karin Loredo expuso sobre la optimización de módulos en Joomla y la aplicación de estrategias web asistidas por Inteligencia Artificial, destacando herramientas y técnicas para mejorar la gestión, funcionalidad y rendimiento de los entornos digitales. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/CONFERENCIALUNES09.jpg"]
+      carouselImages: ["/Prompt.jpeg"]
     },
     {
       id: 5,
