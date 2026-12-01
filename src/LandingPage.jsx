@@ -210,13 +210,13 @@ const sections = {
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
       carouselImages: ["/FERIACIVIL1.jpg", "/FERIACIVIL2.jpg", "/FERIACIVIL3.jpg"]
     },
-    {
+    /*{
       id: 14,
       title: "2:00 PM - Etapa clasificatoria 1. Campeonato futsal Relámpago",
       description: "La etapa clasificatoria 1 del Campeonato de Futsal Relámpago reunió a los equipos participantes en una jornada de competencia deportiva y confraternidad. Lugar: Losa deportiva de la Facultad de Ciencias Biológicas. Organiza: Comité de Deportes de la Facultad de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
       carouselImages: ["/FUTSAL.jpg"]
-    },
+    },*/
     {
       id: 15,
       title: "3:00 PM - Estación de caligrafía china ",
