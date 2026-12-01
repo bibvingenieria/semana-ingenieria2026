@@ -153,7 +153,7 @@ const sections = {
       title: "10:00 AM - IG Library.  Del Acceso al Conocimiento a la Competitividad Global: Preparando a nuestros estudiantes para competir con los Tigres Asiáticos.",
       description: "El Mg. Ing. Humberto Ravest Becerra presentó IG Library y su aporte al acceso al conocimiento y la preparación de estudiantes para competir en un entorno global. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/CONFEMIERCOLES02.jpg"]
+      carouselImages: ["/IG-Library.jpeg"]
     }
   ],
   'Jueves 12': [
