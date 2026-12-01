@@ -104,16 +104,18 @@ const sections = {
       imageUrl: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=600&fit=crop",
       carouselImages: ["/BANDA.jpg", "/HIMNO.jpg", "/FLORES.jpg", "/FOTOGRUPAL.jpg"],
       videoLink: "https://web.facebook.com/share/r/14yxUna1WYc/",
-      youtubeLink: "https://www.youtube.com/watch?v=k6l8k4Q4tlI&list=PL8jHySzs9Ce-UEq2c_wwpv6KZRiMIaVYh"
+      youtubeLink: "https://youtu.be/6G0nughLoUg"
     },
     {
       id: 2,
       title: "10:00 AM - Acto Académico de Inauguración",
       description: "Palabras de bienvenida de la Dra. Ing. Esther Joni Vargas Chang y discurso inaugural del Decano de Ingeniería, Dr. Ing. Santiago Fidel Rojas Tuya. Participación del Embajador de Malasia, quien brindó una conferencia sobre las relaciones bilaterales entre Malasia y el Perú, destacando los vínculos y oportunidades de cooperación entre ambos países. Ceremonia de reconocimiento y premiación a los estudiantes destacados de las Escuelas Profesionales de Ingeniería que ocuparon los primeros puestos en rendimiento académico durante los semestres 2025-II y 2026-I. Palabras del Rector y brindis de honor. Lugar: Auditorio Ollantaytambo.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/AUDITORIO7.jpg", "/AUDITORIO8.jpg", "/AUDITORIO9.jpg", "/PREMIO4.jpg", "/PREMIO5.jpg"]
+      carouselImages: ["/AUDITORIO7.jpg", "/AUDITORIO8.jpg", "/AUDITORIO9.jpg", "/PREMIO4.jpg"],
+      youtubeLink: "https://youtu.be/HBPlgOKqiX8",
+      conferenceYoutubeLink: "https://youtu.be/JlV_lAzfe3w"
     },
-    {
+    { 
       id: 3,
       title: "6:00 PM - Open Source e IOT: La Libertad Tecnológica que Impulsa la Industria",
       description: "El Mg. Ing. José Lau Morales expuso sobre el software de código abierto (Open Source) y el Internet de las Cosas (IoT), destacando su importancia para impulsar la innovación, la libertad tecnológica y la transformación de los procesos industriales. Lugar: Auditorio Ollantaytambo. Organiza: Escuela Profesional de Ingeniería Electrónica.",
@@ -346,7 +348,7 @@ const LandingPage = () => {
             <img src="/logo-bvi-blanco.png" alt="BVI Logo" className="h-32 w-auto object-contain flex-shrink-0" />
           </div>
         </div>
-      </motion.header>
+      </motion.header>  
 
     
       
@@ -443,7 +445,7 @@ const LandingPage = () => {
                         crecimiento y desarrollo institucional de nuestra facultad.
                       </p>
                       <div className="pt-4 md:pt-6 mt-4 md:mt-6">
-                        <p className="text-lg sm:text-xl md:text-2xl font-bold text-green-700 mb-1 md:mb-2">DR. ING. SANTIAGO FIDEL ROJAS TUYA</p>
+                        <p className="text-lg sm:text-xl md:text-2xl font-bold text-green-700 mb-1 md:mb-2">DR. ING. VICTOR BEDER VIDAL BARRENA</p>
                         <p className="text-base sm:text-lg md:text-xl font-semibold text-green-600 pb-3 md:pb-4 border-b-4 border-green-500 inline-block">DECANO DE LA FACULTAD DE INGENIERÍA</p>
                       </div>
                     </div>
@@ -615,21 +617,39 @@ const LandingPage = () => {
                                 <span className="sm:hidden">Facebook</span>
                               </a>
                             )}
-                            {section.youtubeLink && (
-                              <a
-                                href={section.youtubeLink}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-1.5 md:gap-2 bg-red-600 hover:bg-red-700 text-white px-3 sm:px-4 md:px-5 py-2 md:py-2.5 rounded-lg font-semibold text-xs sm:text-sm md:text-base transition-all shadow-md hover:shadow-lg hover:scale-105"
-                                style={{ color: 'white' }}
-                              >
-                                <svg className="w-4 h-4 md:w-5 md:h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
-                                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                                </svg>
-                                <span className="hidden sm:inline">Ver en YouTube</span>
-                                <span className="sm:hidden">YouTube</span>
-                              </a>
-                            )}
+                            
+                              {section.youtubeLink && (
+                                <a
+                                  href={section.youtubeLink}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center justify-center gap-1.5 md:gap-2 bg-red-600 hover:bg-red-700 text-white px-3 sm:px-4 md:px-5 py-2 md:py-2.5 rounded-lg font-semibold text-xs sm:text-sm md:text-base transition-all shadow-md hover:shadow-lg hover:scale-105"
+                                  style={{ color: 'white' }}
+                                >
+                                  <svg className="w-4 h-4 md:w-5 md:h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                  </svg>
+                                  <span className="hidden sm:inline">Ver en YouTube</span>
+                                  <span className="sm:hidden">YouTube</span>
+                                </a>
+                              )}
+
+                              {section.conferenceYoutubeLink && (
+                                <a
+                                  href={section.conferenceYoutubeLink}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="inline-flex items-center justify-center gap-1.5 md:gap-2 bg-red-600 hover:bg-red-700 text-white px-3 sm:px-4 md:px-5 py-2 md:py-2.5 rounded-lg font-semibold text-xs sm:text-sm md:text-base transition-all shadow-md hover:shadow-lg hover:scale-105"
+                                  style={{ color: 'white' }}
+                                >
+                                  <svg className="w-4 h-4 md:w-5 md:h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                  </svg>
+                                  <span>Ver Conferencia</span>
+                                </a>
+                              )}
+
+
                           </div>
                         </div>
                       </motion.div>
