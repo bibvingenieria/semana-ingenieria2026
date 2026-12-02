@@ -127,7 +127,8 @@ const sections = {
       title: "6:00 PM - Optimización de Módulo en Joomla y Estrategias Web Asistidas por IA",
       description: "La Mg. Ing. Karin Loredo expuso sobre la optimización de módulos en Joomla y la aplicación de estrategias web asistidas por Inteligencia Artificial, destacando herramientas y técnicas para mejorar la gestión, funcionalidad y rendimiento de los entornos digitales. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/Prompt.jpeg"]
+      carouselImages: ["/Prompt.jpeg"],
+      youtubeLink: "https://youtu.be/MyH4MhAbvio"
     },
     {
       id: 5,
@@ -144,7 +145,8 @@ const sections = {
       title: "6:00 PM - Gemini Notebook Aplicado a la Investigación",
       description: "El Mg. Ing. Luis Piedra Rubio expuso sobre la aplicación de Gemini Notebook en la investigación, destacando sus herramientas y funcionalidades para organizar información, analizar fuentes y facilitar el desarrollo de trabajos académicos. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/Gemini.jpeg"]
+      carouselImages: ["/Gemini.jpeg"],
+      youtubeLink: "https://youtu.be/yq1e8FA1w3U"
     }
   ],
   'Miércoles 11': [
@@ -153,7 +155,8 @@ const sections = {
       title: "10:00 AM - IG Library.  Del Acceso al Conocimiento a la Competitividad Global: Preparando a nuestros estudiantes para competir con los Tigres Asiáticos.",
       description: "El Mg. Ing. Humberto Ravest Becerra presentó IG Library y su aporte al acceso al conocimiento y la preparación de estudiantes para competir en un entorno global. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/IG-Library.jpeg"]
+      carouselImages: ["/IG-Library.jpeg"],
+      youtubeLink: "https://youtu.be/GQwafbyElL0"
     }
   ],
   'Jueves 12': [
@@ -162,7 +165,8 @@ const sections = {
       title: "6:00 PM - IA como Herramienta de Soporte en la Formulación, Redacción y Publicación Científica Indizada",
       description: "El Dr. Ing. Pedro Huamaní Navarrete expuso sobre el uso de la Inteligencia Artificial como herramienta de apoyo en la formulación, redacción y publicación de artículos científicos. Lugar: Vía Zoom. Organiza: Biblioteca Virtual de Ingeniería.",
      imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/CONFEJUEVES03.jpg"]
+      carouselImages: ["/CONFEJUEVES03.jpg"],
+      youtubeLink: "https://youtu.be/9dHhE1cGMDE"
     }
   ],
   'Viernes 13': [
@@ -171,8 +175,8 @@ const sections = {
       title: "11:00 AM -  Ingeniería Descarbonizada y Algoritmos Verdes: Innovación Material e IA Sostenible para la Infraestructura del Futuro",
       description: "La comunidad de Ingeniería se reunió en la Gran Cena de Confraternidad, una noche especial de celebración y camaradería. El evento contó con un buffet internacional, orquesta en vivo y show artístico. Los docentes, estudiantes y autoridades compartieron en el restaurante Mandarin (Av. Javier Prado Este 1860), cerrando con broche de oro la Semana de la Facultad de Ingeniería 2025.",
       imageUrl: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
-      carouselImages: ["/AlgoritmoVerde.jpeg"]
-
+      carouselImages: ["/AlgoritmoVerde.jpeg"],
+      youtubeLink: "https://youtu.be/CkKOj_uRLm0"
     }
   /*  {
       id: 10,
