@@ -103,7 +103,7 @@ const sections = {
       description: "Ceremonia oficial con izamiento de pabellones por la Banda del Ejército, entonación de himnos y entrega de ofrenda floral. Participaron el Vicerrector Académico Dr. Héctor Hugo Sánchez Carlessi, Vicerrectora de Investigación Dra. Sandra Negro y Decano de Ingeniería Dr. Ing. Santiago Fidel Rojas Tuya.",
       imageUrl: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&h=600&fit=crop",
       carouselImages: ["/BANDA.jpg", "/HIMNO.jpg", "/FLORES.jpg", "/FOTOGRUPAL.jpg"],
-      videoLink: "https://web.facebook.com/share/r/14yxUna1WYc/",
+      /*videoLink: "https://web.facebook.com/share/r/14yxUna1WYc/",*/
       youtubeLink: "https://youtu.be/6G0nughLoUg"
     },
     {
